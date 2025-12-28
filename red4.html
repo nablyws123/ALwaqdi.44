@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>الصفحة التعريفية | عبدالله إسماعيل الواقدي</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }body {
+  margin: 0;
+  font-family: 'Cairo', Arial, sans-serif;
+  background: radial-gradient(circle at top, #1b3c4a, #0b1f29 60%);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.wrapper {
+  max-width: 1200px;
+  width: 100%;
+}
+
+.card {
+  background: linear-gradient(145deg, rgba(255,255,255,0.12), rgba(255,255,255,0.04));
+  backdrop-filter: blur(14px);
+  border-radius: 30px;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.55);
+  padding: 50px;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 50px;
+  animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.profile-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-image img {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid rgba(255,255,255,0.35);
+  box-shadow: 0 0 0 10px rgba(255,255,255,0.05);
+  transition: transform 0.4s ease;
+}
+
+.profile-image img:hover {
+  transform: scale(1.05);
+}
+
+.content h1 {
+  margin: 0;
+  font-size: 2.8em;
+  font-weight: 800;
+  color: #ffd369;
+}
+
+.content h2 {
+  margin-top: 10px;
+  font-size: 1.3em;
+  font-weight: 400;
+  color: #e5e5e5;
+}
+
+.content p {
+  margin-top: 25px;
+  font-size: 1.05em;
+  line-height: 2;
+  color: #f2f2f2;
+  max-width: 800px;
+}
+
+.info {
+  margin-top: 35px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.info span {
+  background: linear-gradient(135deg, rgba(255,255,255,0.22), rgba(255,255,255,0.08));
+  padding: 12px 22px;
+  border-radius: 40px;
+  font-size: 0.95em;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.info span:hover {
+  transform: translateY(-4px);
+  background: rgba(255,255,255,0.28);
+}
+
+.info a {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 45px;
+  font-size: 0.85em;
+  color: #cfcfcf;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  padding-top: 18px;
+}
+
+@media (max-width: 900px) {
+  .card {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 35px 25px;
+  }
+
+  .content p {
+    max-width: 100%;
+  }
+}
+
+  </style>
+</head>
+<body>  <div class="wrapper">
+    <div class="card"><div class="profile-image">
+    <img src="gg4.png" alt="صورة عبدالله الواقدي">
+  </div>
+
+  <div class="content">
+    <h1>عبدالله إسماعيل الواقدي</h1>
+    <h2>مصمم ومبرمج | عاشق للكلمة والإبداع</h2>
+
+    <p>
+      أنا عبدالله إسماعيل الواقدي، شغوف ببناء التجارب الرقمية الراقية،
+      أرى في البرمجة هندسة للفكر، وفي التصميم لغة صامتة تخاطب الروح.
+      أكتب لأن الكلمة تكمل ما تعجز عنه الشيفرة،
+      وأسعى دائمًا للجمع بين الجمال التقني والعمق الإنساني.
+    </p>
+
+    <div class="info">
+      <span>HTML & CSS</span>
+      <span>تصميم واجهات</span>
+      <span>برمجة</span>
+      <span>كتابة إبداعية</span>
+      <span>
+        <a href="tel:715781449">📞 اتصال: 715781449</a>
+      </span>
+      <span>
+        <a href="https://wa.me/715781449" target="_blank">💬 واتساب</a>
+      </span>
+    </div>
+
+    <footer>
+      © 2025 | الصفحة التعريفية لعبدالله إسماعيل الواقدي
+    </footer>
+  </div>
+
+</div>
+
+  </div></body>
+</html>
